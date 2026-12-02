@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f8f2;
+    color: #26382b;
+}
+
+/* Crop Guidance Section */
+.crop-guidance {
+    padding: 55px 7%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.subtitle {
+    color: #6b9e3d;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.heading h1 {
+    color: #20552f;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.heading p:last-child {
+    color: #68766b;
+}
+/* Crop Guidance Background Image */
+
+.crop-guidance {
+    position: relative;
+    padding: 55px 7%;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.60),
+            rgba(0, 0, 0, 0.60)
+        ),
+        url("https://organicabiotech.com/wp-content/uploads/2021/10/organic-farming-min.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Heading Text */
+
+.crop-guidance .heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.crop-guidance .heading h1 {
+    color: white;
+    font-size: 38px;
+}
+
+.crop-guidance .heading p {
+    color: white;
+}
+
+.crop-guidance .heading .subtitle {
+    color: #b8e994;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Crop Cards */
+.crop-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.crop-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.crop-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.13);
+}
+
+.crop-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.crop-info {
+    padding: 22px;
+}
+
+.crop-info h2 {
+    color: #276239;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.crop-info p {
+    font-size: 14px;
+    color: #59665d;
+    margin-bottom: 9px;
+    line-height: 1.5;
+}
+
+.crop-info .description {
+    margin-top: 13px;
+    color: #718075;
+}
+
+.crop-info a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 17px;
+    background-color: #4f8b37;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.crop-info a:hover {
+    background-color: #24552e;
+}
+
+/* Season Section */
+.season-section {
+    padding: 55px 7%;
+    background-color: #eaf2e5;
+    text-align: center;
+}
+
+.season-section h2,
+.extra-guidance h2 {
+    color: #20552f;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.season-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.season-box {
+    background: white;
+    padding: 25px;
+    border-radius: 9px;
+    border-bottom: 4px solid #6b9e3d;
+}
+
+.season-box h3 {
+    color: #276239;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.season-box p {
+    color: #6b9e3d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.season-box span {
+    color: #68766b;
+    font-size: 14px;
+}
+
+/* Soil, Weather and Protection */
+.extra-guidance {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.resource-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.resource-box {
+    background: white;
+    padding: 28px 22px;
+    border-radius: 9px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.resource-box h3 {
+    color: #276239;
+    margin-bottom: 12px;
+}
+
+.resource-box p {
+    color: #68766b;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.resource-box a {
+    display: inline-block;
+    background: #4f8b37;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.resource-box a:hover {
+    background: #24552e;
+}
+
+/* Tablet Responsive Design */
+@media (max-width: 900px) {
+    .crop-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .season-container,
+    .resource-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    .crop-guidance,
+    .season-section,
+    .extra-guidance {
+        padding: 40px 5%;
+    }
+
+    .heading h1 {
+        font-size: 30px;
+    }
+
+    .crop-container,
+    .season-container,
+    .resource-container {
+        grid-template-columns: 1fr;
+    }
+
+    .crop-card img {
+        height: 220px;
+    }
+
+    .season-section h2,
+    .extra-guidance h2 {
+        font-size: 25px;
+    }
+}
