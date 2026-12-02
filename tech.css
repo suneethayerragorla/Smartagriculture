@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8f2;
+    color: #333;
+}
+
+/* Technology Section */
+.technology-section,
+.benefits-section,
+.dashboard-section {
+    padding: 55px 8%;
+}
+
+.technology-section h1,
+.benefits-section h1,
+.dashboard-section h1 {
+    text-align: center;
+    color: #205b36;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* Technology Cards */
+.technology-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.technology-card {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.technology-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Alternating Layout */
+.technology-card.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Images */
+.image {
+    width: 50%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.image img:hover {
+    transform: scale(1.08);
+}
+
+/* Text Content */
+.content {
+    width: 50%;
+    padding: 30px;
+}
+
+
+
+.content h2 {
+    color: #205b36;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.content p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+
+/* Dashboard */
+.dashboard {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 12px;
+}
+
+.dashboard-header h2 {
+    color: #205b36;
+    font-size: 22px;
+}
+
+.status {
+    color: #438b40;
+    font-size: 13px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.data-card {
+    background: #eff6eb;
+    padding: 25px 15px;
+    border-radius: 10px;
+    text-align: center;
+    border-bottom: 4px solid #62a74d;
+}
+
+.data-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.data-card h3 {
+    color: #527052;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.data-card h2 {
+    color: #205b36;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.data-card p {
+    color: #777;
+    font-size: 12px;
+}
+
+
+/* Tablet */
+@media (max-width: 900px) {
+    .benefits-container,
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .technology-section,
+    .benefits-section,
+    .dashboard-section {
+        padding: 35px 5%;
+    }
+
+    .technology-section h1,
+    .benefits-section h1,
+    .dashboard-section h1 {
+        font-size: 25px;
+    }
+
+    .technology-card,
+    .technology-card.reverse {
+        flex-direction: column;
+    }
+
+    .image,
+    .content {
+        width: 100%;
+    }
+
+    .image {
+        height: 220px;
+    }
+
+    .benefits-container,
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard {
+        padding: 18px;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
