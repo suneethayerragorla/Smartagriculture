@@ -1,27 +1,607 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>My Profile</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisan Mitra - Smart Farming</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
 
-    <h1>My Profile</h1>
+<!-- HOME SECTION -->
 
-    <h2>About Me</h2>
+<header>
 
-    <p>My name is Suneetha.</p>
+    <!-- ================= HEADER ================= -->
 
-    <p>I am learning HTML and CSS.</p>
+<header class="site-header">
 
-    <h2>My Skills</h2>
+    <div class="logo">
+        <img src="Assets/logo.png.png" alt="Kisan Mitra Logo" class="logo-icon">
 
-    <ul>
-        <li>htm  l  </li>
-        <li>CSS</li>
-        <li>Python</li>
-    </ul>
-    <p> name : abhinaya</p>
+        <img src="Assets/project name.png" alt="Kisan Mitra" class="project-logo">
+    </div>
+
+    <nav class="main-nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#technologies">Technologies</a>
+        <a href="#crops">Crops Guide</a>
+        <a href="#schemes">Government Schemes</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+</header>
+
+<!-- HERO SECTION WITH BACKGROUND VIDEO -->
+
+<section class="hero" id="home">
+
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="Assets/video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <h4>Welcome to Kisan Mitra!</h4>
+
+        <h1>
+            Smart Farming for
+            <span>a Better Tomorrow</span>
+        </h1>
+
+        <p>
+            Discover better farming methods, manage your crops,
+            protect your plants and grow a healthier harvest
+            with simple agricultural guidance.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#crops" class="btn green">
+                Explore Crops →
+            </a>
+
+            <a href="#technologies" class="btn light-green">
+                Farming Tips →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURE CARDS -->
+
+<section class="features">
+
+    <div class="card">
+        <img src="Assets/ourcrop.jpg" alt="Our Crops">
+
+        <div class="card-content">
+            <img class="card-icon" src="Assets/crops.png" alt="Crops Icon">
+
+            <div>
+                <h3>Our Crops</h3>
+                <p>Explore various crops</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="Assets/farmingtips.jpg" alt="Farming Tips">
+
+        <div class="card-content">
+            <img class="card-icon" src="Assets/tips.png" alt="Tips Icon">
+
+            <div>
+                <h3>Farming Tips</h3>
+                <p>Get expert advice</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="Assets/plantprotection.jpg" alt="Plant Protection">
+
+        <div class="card-content">
+            <img class="card-icon" src="Assets/protection.png" alt="Protection Icon">
+
+            <div>
+                <h3>Plant Protection</h3>
+                <p>Keep your plants safe</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="Assets/harvesting.jpg" alt="Healthy Harvest">
+
+        <div class="card-content">
+            <img class="card-icon" src="Assets/harvest.png" alt="Harvest Icon">
+
+            <div>
+                <h3>Healthy Harvest</h3>
+                <p>Grow better produce</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- SMART FARMING TECHNOLOGIES -->
+
+<section class="technology-section" id="technologies">
+
+    <h1>Smart Farming Technologies</h1>
+
+    <p class="section-intro">
+        Discover innovative technologies that transform
+        traditional agriculture into smart and sustainable farming.
+    </p>
+
+    <div class="technology-container">
+
+        <div class="technology-card">
+
+            <div class="image">
+                <img src="https://res.cloudinary.com/tt4m3bpn/image/upload/c_auto,h_518,w_853/f_auto/q_auto/iot" alt="IoT Smart Farming">
+            </div>
+
+            <div class="content">
+                <h2>IOT-Based Agriculture</h2>
+
+                <p>
+                    IOT technology uses smart sensors to monitor
+                    soil moisture, temperature and humidity.
+                    It helps farmers collect real-time information
+                    and make better agricultural decisions.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="technology-card reverse">
+
+            <div class="image">
+                <img src="https://res.cloudinary.com/tt4m3bpn/image/upload/c_auto,h_518,w_853/f_auto/q_auto/smart.png" alt="Agricultural Drones">
+            </div>
+
+            <div class="content">
+                <h2>Agricultural Drones</h2>
+
+                <p>
+                    Agricultural drones help farmers monitor
+                    crop health, spray fertilizers and pesticides,
+                    and survey large agricultural fields.
+                    They save time and reduce manual effort.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="technology-card">
+
+            <div class="image">
+                <img src="https://res.cloudinary.com/tt4m3bpn/image/upload/c_auto,h_518,w_853/f_auto/q_auto/gps" alt="GPS Precision Farming">
+            </div>
+
+            <div class="content">
+                <h2>GPS-Based Farming</h2>
+
+                <p>
+                    GPS technology supports accurate field
+                    mapping, tractor navigation and precision
+                    planting. It helps farmers manage land
+                    efficiently and reduce resource wastage.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="technology-card reverse">
+
+            <div class="image">
+                <img src="https://res.cloudinary.com/tt4m3bpn/image/upload/c_auto,h_518,w_853/f_auto/q_auto/farm.png" alt="Farm Automation">
+            </div>
+
+            <div class="content">
+                <h2>Farm Automation</h2>
+
+                <p>
+                    Farm automation uses advanced machines
+                    and automatic irrigation systems to perform
+                    farming operations. It reduces labour,
+                    saves time and improves farm efficiency.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SMART FARMING DASHBOARD -->
+
+<section class="dashboard-section" id="dashboard">
+
+    <h1>Smart Farming Dashboard</h1>
+
+    <p class="section-intro">
+        Monitor important farm conditions through
+        a smart agriculture dashboard.
+    </p>
+
+    <div class="dashboard">
+
+        <div class="dashboard-header">
+            <h2>Farm Monitoring Overview</h2>
+        </div>
+
+        <div class="dashboard-cards">
+
+            <div class="data-card">
+                <div class="data-icon">💧</div>
+                <h3>Soil Moisture</h3>
+                <h2>68%</h2>
+                <p>Soil water level</p>
+            </div>
+
+            <div class="data-card">
+                <div class="data-icon">🌡️</div>
+                <h3>Temperature</h3>
+                <h2>28°C</h2>
+                <p>Field temperature</p>
+            </div>
+
+            <div class="data-card">
+                <div class="data-icon">☁️</div>
+                <h3>Humidity</h3>
+                <h2>72%</h2>
+                <p>Air humidity</p>
+            </div>
+
+            <div class="data-card">
+                <div class="data-icon">🌱</div>
+                <h3>Crop Health</h3>
+                <h2>Good</h2>
+                <p>Crop condition</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CROP GUIDANCE -->
+
+<section class="crop-guidance" id="crops">
+
+    <div class="heading">
+
+        <p class="subtitle">SMART AGRICULTURE</p>
+
+        <h1>Crop Guidance</h1>
+
+        <p>
+            Choose suitable crops based on season,
+            soil and weather conditions.
+        </p>
+
+    </div>
+
+    <div class="crop-container">
+
+        <div class="crop-card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700" alt="Rice field">
+
+            <div class="crop-info">
+                <h2>Rice</h2>
+                <p><strong>Season:</strong> Monsoon</p>
+                <p><strong>Soil:</strong> Clayey and alluvial soil</p>
+                <p><strong>Weather:</strong> Warm and humid climate</p>
+                <p><strong>Water:</strong> Requires regular water supply.</p>
+                <a href="https://en.wikipedia.org/wiki/Rice" target="_blank">More Information</a>
+            </div>
+        </div>
+
+        <div class="crop-card">
+            <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=700" alt="Maize crop">
+
+            <div class="crop-info">
+                <h2>Maize</h2>
+                <p><strong>Season:</strong> Monsoon and Winter</p>
+                <p><strong>Soil:</strong> Well-drained loamy soil</p>
+                <p><strong>Weather:</strong> Warm and sunny climate</p>
+                <p><strong>Water:</strong> Needs sufficient moisture.</p>
+                <a href="https://en.wikipedia.org/wiki/Maize" target="_blank">More Information</a>
+            </div>
+        </div>
+
+        <div class="crop-card">
+            <img src="Assets/cotton.jpeg" alt="Cotton crop">
+
+            <div class="crop-info">
+                <h2>Cotton</h2>
+                <p><strong>Season:</strong> Monsoon</p>
+                <p><strong>Soil:</strong> Deep black soil</p>
+                <p><strong>Weather:</strong> Warm climate</p>
+                <p><strong>Water:</strong> Requires suitable moisture and drainage.</p>
+                <a href="https://en.wikipedia.org/wiki/Cotton" target="_blank">More Information</a>
+            </div>
+        </div>
+
+        <div class="crop-card">
+            <img src="Assets/groundnuts.jpeg" alt="Groundnut field">
+
+            <div class="crop-info">
+                <h2>Groundnut</h2>
+                <p><strong>Season:</strong> Monsoon and Winter</p>
+                <p><strong>Soil:</strong> Sandy loam soil</p>
+                <p><strong>Weather:</strong> Warm and sunny climate</p>
+                <p><strong>Water:</strong> Needs moderate moisture.</p>
+                <a href="https://en.wikipedia.org/wiki/Peanut" target="_blank">More Information</a>
+            </div>
+        </div>
+
+        <div class="crop-card">
+            <img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=700" alt="Chickpea crop">
+
+            <div class="crop-info">
+                <h2>Chickpea</h2>
+                <p><strong>Season:</strong> Winter</p>
+                <p><strong>Soil:</strong> Well-drained loamy soil</p>
+                <p><strong>Weather:</strong> Cool and dry climate</p>
+                <p><strong>Water:</strong> Requires limited irrigation.</p>
+                <a href="https://en.wikipedia.org/wiki/Chickpea" target="_blank">More Information</a>
+            </div>
+        </div>
+
+        <div class="crop-card">
+            <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=700" alt="Wheat crop">
+
+            <div class="crop-info">
+                <h2>Wheat</h2>
+                <p><strong>Season:</strong> Winter</p>
+                <p><strong>Soil:</strong> Well-drained loamy and clay loam soil</p>
+                <p><strong>Weather:</strong> Cool during growth and dry during maturity</p>
+                <p><strong>Water:</strong> Requires irrigation at important growth stages.</p>
+                <a href="https://en.wikipedia.org/wiki/Wheat" target="_blank">More Information →</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CROP SEASONS -->
+
+<section class="season-section">
+
+    <h2>Crop Seasons in India</h2>
+
+    <div class="season-container">
+
+        <div class="season-box">
+            <h3>Monsoon</h3>
+            <p>June - October</p>
+            <span>Rice, Maize, Cotton</span>
+        </div>
+
+        <div class="season-box">
+            <h3>Winter</h3>
+            <p>October - March</p>
+            <span>Chickpea, Wheat, Mustard</span>
+        </div>
+
+        <div class="season-box">
+            <h3>Summer</h3>
+            <p>March - June</p>
+            <span>Watermelon, Cucumber, Muskmelon</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SOIL AND WEATHER -->
+
+<section class="extra-guidance">
+
+    <h2>Soil and Weather Information</h2>
+
+    <div class="resource-container">
+
+        <div class="resource-box">
+            <h3>Soil Testing</h3>
+            <p>Check soil nutrients and pH before selecting a crop.</p>
+            <a href="https://soilhealth.dac.gov.in/" target="_blank">Check Soil Health</a>
+        </div>
+
+        <div class="resource-box">
+            <h3>Weather Updates</h3>
+            <p>Check rainfall and temperature before planning farming activities.</p>
+            <a href="https://mausam.imd.gov.in/" target="_blank">Check Weather</a>
+        </div>
+
+        <div class="resource-box">
+            <h3>Crop Protection</h3>
+            <p>Identify pests and diseases before choosing a treatment.</p>
+            <a href="https://ppqs.gov.in/" target="_blank">Pesticide Information</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GOVERNMENT SCHEMES -->
+
+<section class="schemes-section" id="schemes">
+
+    <div class="schemes-header">
+
+        <h2>Government Schemes &amp; Subsidies</h2>
+
+        <h3>
+            Empowering Farmers Through Financial Assistance
+            &amp; Modernization Initiatives
+        </h3>
+
+        <p>
+            Explore government programs, grants, and credit facilities
+            designed for sustainable and smart farming with KisanMitra.
+        </p>
+
+    </div>
+
+    <div class="schemes-container">
+
+        <div class="scheme-card">
+
+            <div class="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&q=80&w=600" alt="Farmer checking mobile device">
+            </div>
+
+            <div class="card-content">
+                <span class="scheme-number">01. PM-KISAN Yojana</span>
+                <p class="scheme-desc">
+                    Direct income support of ₹6,000 per year for eligible farmers.
+                </p>
+                <a href="https://pmkisan.gov.in/" target="_blank" class="scheme-btn">Learn More →</a>
+            </div>
+
+        </div>
+
+        <div class="scheme-card">
+
+            <div class="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?auto=format&fit=crop&q=80&w=600" alt="Drip irrigation">
+            </div>
+
+            <div class="card-content">
+                <span class="scheme-number">02. Per Drop More Crop</span>
+                <p class="scheme-desc">
+                    Supports efficient irrigation systems and water conservation.
+                </p>
+                <a href="https://pmksy.gov.in/" target="_blank" class="scheme-btn">Learn More →</a>
+            </div>
+
+        </div>
+
+        <div class="scheme-card">
+
+            <div class="card-image-wrapper">
+                <img src="Assets/drone.jpeg" alt="Agricultural drone">
+            </div>
+
+            <div class="card-content">
+                <span class="scheme-number">03. Agri-Infrastructure Fund</span>
+                <p class="scheme-desc">
+                    Supports agricultural infrastructure and post-harvest facilities.
+                </p>
+                <a href="https://agriinfra.dac.gov.in/" target="_blank" class="scheme-btn">Learn More →</a>
+            </div>
+
+        </div>
+
+        <div class="scheme-card">
+
+            <div class="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&q=80&w=600" alt="Harvester in farm">
+            </div>
+
+            <div class="card-content">
+                <span class="scheme-number">04. PM Fasal Bima Yojana</span>
+                <p class="scheme-desc">
+                    Crop insurance support against eligible natural risks and losses.
+                </p>
+                <a href="https://pmfby.gov.in/" target="_blank" class="scheme-btn">Learn More →</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="schemes-footer">
+        <p>KisanMitra - Supporting Farmers, Advancing Agriculture</p>
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="km-footer" id="contact">
+
+    <div class="km-footer-top">
+
+        <div class="km-col km-about">
+            <h3>About: Agriculture &amp; Smart Farming</h3>
+            <p>
+                KisanMitra brings smart technology and government
+                support to farmers for better, sustainable farming.
+            </p>
+        </div>
+
+        <div class="km-col">
+            <h4>Smart Technologies</h4>
+            <ul>
+                <li><a href="#technologies">IoT in Agriculture</a></li>
+                <li><a href="#technologies">Smart Drones</a></li>
+                <li><a href="#technologies">GPS Technology</a></li>
+                <li><a href="#technologies">Farm Automation</a></li>
+            </ul>
+        </div>
+
+        <div class="km-col">
+            <h4>Government Schemes</h4>
+            <ul>
+                <li><a href="#schemes">PM-KISAN Yojana</a></li>
+                <li><a href="#schemes">Per Drop More Crop</a></li>
+                <li><a href="#schemes">Agri-Infrastructure Fund</a></li>
+                <li><a href="#schemes">PM Fasal Bima Yojana</a></li>
+            </ul>
+        </div>
+
+        <div class="km-col">
+            <h4>Contact Us</h4>
+
+            <ul class="km-contact">
+                <li>📍 India</li>
+                <li>📞 +91 1234567890</li>
+                <li>✉️ kisanmitra@gmail.com</li>
+            </ul>
+
+            <div class="km-social">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="YouTube">▶</a>
+                <a href="#" aria-label="Instagram">◎</a>
+                <a href="#" aria-label="WhatsApp">✆</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="km-footer-bottom">
+        🌱 KisanMitra - Growing Smarter, Farming Better
+        | © 2026 KisanMitra. All rights reserved.
+    </div>
+
+</footer>
 
 </body>
 </html>
